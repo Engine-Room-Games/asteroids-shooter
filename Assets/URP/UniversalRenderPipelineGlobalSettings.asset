@@ -61,6 +61,7 @@ MonoBehaviour:
       - rid: 8700573546628251649
       - rid: 8700573546628251650
       - rid: 8700573546628251651
+      - rid: 3341369040653254656
     m_RuntimeSettings:
       m_List: []
   m_AssetVersion: 8
@@ -122,6 +123,10 @@ MonoBehaviour:
           - {r: 0.5, g: 0, b: 0.5, a: 1}
           - {r: 0.5, g: 0.5, b: 0.5, a: 1}
           - {r: 0, g: 0, b: 1, a: 1}
+    - rid: 3341369040653254656
+      type: {class: RenderingDebuggerRuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
+      data:
+        m_version: 0
     - rid: 7752762179098771456
       type: {class: UniversalRenderPipelineRuntimeTextures, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
