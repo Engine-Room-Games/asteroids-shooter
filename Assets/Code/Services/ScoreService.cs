@@ -10,15 +10,17 @@ namespace EngineRoom.Examples.Services
         public int CurrentScore { get; private set; }
         
         private readonly IGameSettings _gameSettings;
+        private readonly IBoosterService _boosterService;
 
-        public ScoreService(IGameSettings gameSettings)
+        public ScoreService(IGameSettings gameSettings, IBoosterService boosterService)
         {
             _gameSettings = gameSettings;
+            _boosterService = boosterService;
         }
         
         public void AddScore()
         {
-            CurrentScore += _gameSettings.PointsPerHit;
+            CurrentScore += _gameSettings.PointsPerHit * _boosterService.Multiplier;
             ScoreChanged?.Invoke(CurrentScore);
         }
 

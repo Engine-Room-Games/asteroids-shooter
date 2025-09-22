@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: Game Settings
   m_EditorClassIdentifier: EngineRoom.Examples::EngineRoom.Examples.Settings.GameSettings
   <PointsPerHit>k__BackingField: 10
-  <PointsPerMiss>k__BackingField: -5
+  <PointsPerMiss>k__BackingField: 0
   <AimRotationDegreesPerSecond>k__BackingField: 60
   <DespawnTargetAfterSeconds>k__BackingField: 5
   <TargetSpawnCooldownInSeconds>k__BackingField: 4
+  <EnableScoreBoosters>k__BackingField: 1
+  <BoosterChance>k__BackingField: 0.3
