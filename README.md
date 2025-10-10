@@ -17,7 +17,8 @@ Classic asteroids shooting action with a twist - each workshop adds new features
 Each workshop branch is a snapshot in time - perfect for following along with the videos or exploring specific implementations.
 
 - [`main`](https://github.com/Engine-Room-Games/asteroids-shooter/tree/main) - The latest and greatest! Contains code from the most recent workshop
-- [`workshops/00-vcontainer`](https://github.com/Engine-Room-Games/asteroids-shooter/tree/workshops/00-vcontainer) - Game state after implementing VContainer architecture
+- [`workshops/00-vcontainer`](https://github.com/Engine-Room-Games/asteroids-shooter/tree/workshops/00-vcontainer) - Dependency injection with VContainer architecture ([📺 Watch](https://youtu.be/G3dzcKoo62U))
+- [`workshops/01-unit-tests`](https://github.com/Engine-Room-Games/asteroids-shooter/tree/workshops/01-unit-tests) - Unit testing with Unity Test Framework ([📺 Watch](https://youtu.be/5TI0uIyjP6I))
 
 ## 📚 Workshop Documentation
 
